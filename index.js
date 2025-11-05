@@ -1,4 +1,4 @@
-//Arrow functions
+//Arrow functions - ett annat sätt att skriva funktioner på
 
 function greeting(name){
     return "Hello " + name;
@@ -17,13 +17,9 @@ let foods = ["Kebab","Pizza","Vårrullar","Hamburgare"]
 
 //Loop för varje item i array
 foods.forEach(food => console.log(food))
+//Vi använder en arrow-function, men du kan lägga in en vanlig funktion här också
 
-//Samma som for-loop
-// for(let x=0; x < foods.length; x++){
-//     console.log(arr[x]);
-// }
-
-//Filter-metod 
+//Exempel på .filter-metoden 
 let studentAges = [18,58,38,14,9,53]
 let over18 = studentAges.filter( (age) => {return age>=18})
 
