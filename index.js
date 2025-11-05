@@ -1,42 +1,102 @@
-//for(startvärde, villkor, värdeförändring)
+function getEven(arr){
+    
+    let evenNumbers = [];
 
-let mittTal = 0;
-mittTal += 2
-// mittTal = mittTal + 2
+    for(let x=0; x< arr.length; x++){
+        //modulus operator
+        if(arr[x] % 2 === 0){
+            evenNumbers.push(arr[x])
+        }
+    } //slut på loop
 
-// console.log(mittTal)
+    console.log(evenNumbers);
+    return evenNumbers
 
-//For-loop
-
-let numbers = [10,11,12,13,14,15];
-let bigNumbers = [153,5474574,45674,12347,8455,2674]
-for(let i=0; i < numbers.length; i++){
-    console.log(numbers[i])
 }
 
+// getEven([1,2,3,4,5,6])
+// getEven([44,673,84,95,99,13,64,78])
 
+function multiply(arr){
 
-function addNumbers(arr){
-    let total=0;
+    let total = 1;
 
-    for(let x=0; x<arr.length; x++){
-        total = total + arr[x];
-        // console.log("Total value: " + total);
+    for(let x=0;x<arr.length;x++){
+        total *= arr[x]; //total = total * arr[x]
     }
 
-    // console.log(total);
+    console.log(total);
+    return total;
+}
+// multiply([1,2,3,4])
+
+function getStrawberries(arr){
+
+    let foundStrawberries = false;
+
+    for(let x=0;x<arr.length;x++){
+        //Loopa igenom array
+        console.log("Letar efter jordgubbar, hittade " + arr[x]);
+        if(arr[x] === "Jordgubbar"){
+            foundStrawberries = true;
+            break;
+        }
+    }
+
+    console.log(foundStrawberries);
+    return foundStrawberries;
 }
 
-// addNumbers(numbers)
-addNumbers(bigNumbers)
-//While-loop
+// getStrawberries(["Blåbär","Hallon","Jordgubbar","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon","Havtorn","Blåbär","Hallon",])
 
 
-let x = 0;
-let totalY = 0;
-while(x<bigNumbers.length){
-    totalY = totalY + bigNumbers[x];
-    x++;  
+function oddOrEven(arr){
+
+    let odd = 0;
+    let even = 0;
+
+    for(let x=0;x<arr.length;x++){
+
+        if(arr[x] % 2 ===0){
+            even++;
+            if(even > arr.length / 2){
+                break;
+            }
+        } else {
+            odd++;
+            if(odd > arr.length / 2){
+                break;
+            }
+        }
+    }
+    
+    console.log(`Odd: ${odd} - Even: ${even}`)
+    
+    if(odd > even){
+        return "Odd array"
+    } else if(even > odd){
+        return "Even array"
+    } else {
+        return "Balanced array"
+    }
+
 }
 
-console.log(totalY);
+console.log(oddOrEven([5,3,1,7,7,7,7,7,7,4,6,9,10]));
+
+function getLongNames(arr){
+
+    let longNames = [];
+    
+    for(let x=0;x<arr.length;x++){
+        if(arr[x].length > 6){
+            longNames.push(arr[x])
+        }
+    }
+    
+    console.log(longNames);
+    return longNames
+}
+
+
+getLongNames(["Hanna","Brandon","Batman","Russell","Alicia","Hermione"])
